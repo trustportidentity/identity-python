@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trustportidentity-identity"
+version = "1.0.0"
+description = "Official TrustPort Identity OAuth2/OIDC & SSO SDK for Python, FastAPI, Flask, and Django"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+fastapi = ["fastapi>=0.110"]
